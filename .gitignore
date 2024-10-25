@@ -10,3 +10,5 @@
 /windows-asr/*.exe
 /SpeechRecognizer/SpeechRecognizer/x64
 /TestASR/test-asr/x64
+# Locally reconstructed assets
+/SpeechRecognizer/SpeechRecognizer/lib/sherpa-onnx-core.lib

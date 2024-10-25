@@ -1,0 +1,69 @@
+{
+  "format": "file-parts-v1",
+  "filename": "sherpa-onnx-core.lib",
+  "size": 564307386,
+  "sha256": "7293863c2faa45ef50873d6bbc0ee31413d6c86ebe913c562a1051d982907521",
+  "part_size": 50331648,
+  "parts": [
+    {
+      "name": "part-000001.bin",
+      "size": 50331648,
+      "sha256": "b501ada5a292537ad95a20306cf16aebea6ec9d9b0fce87d2f18ae91db9c46b1"
+    },
+    {
+      "name": "part-000002.bin",
+      "size": 50331648,
+      "sha256": "9dfc2b47fbc85a086df73d323df0d387545dc3a8fa695dc5c57edbbcc315a99f"
+    },
+    {
+      "name": "part-000003.bin",
+      "size": 50331648,
+      "sha256": "47d042f0ac117592c0527999b897f829013b191e1928ecf72a30e0e22eba12ac"
+    },
+    {
+      "name": "part-000004.bin",
+      "size": 50331648,
+      "sha256": "c8c74750e9bf9fa57fa593b561a525b0611bc09c3afb482bb3e6435956df695b"
+    },
+    {
+      "name": "part-000005.bin",
+      "size": 50331648,
+      "sha256": "9c22c3b851ee504aaf6b61d35a94466c56f732e586088d69def432f1d912b425"
+    },
+    {
+      "name": "part-000006.bin",
+      "size": 50331648,
+      "sha256": "353505ea57a672ce1dd4ca3ee911111b09a89b1e0c3d9ff076ec8453aef21028"
+    },
+    {
+      "name": "part-000007.bin",
+      "size": 50331648,
+      "sha256": "eab3f47b00fa1abbe20b1d713f92f9c7792ec0cf3338d494bb026dde2f2d1264"
+    },
+    {
+      "name": "part-000008.bin",
+      "size": 50331648,
+      "sha256": "7f17c8dc0e60b9e6585423c9c0d510fc6e1374aa8594baf46c8aaeb0ea37a253"
+    },
+    {
+      "name": "part-000009.bin",
+      "size": 50331648,
+      "sha256": "83ce0c775fc8ecdcee6b19db170e5db9377e5e2f32ac6efabe96c010533cfeac"
+    },
+    {
+      "name": "part-000010.bin",
+      "size": 50331648,
+      "sha256": "778d8215090a6bab9f47d6debfed4187f6c8d8df7d975f6f69e2d3dc19c3984c"
+    },
+    {
+      "name": "part-000011.bin",
+      "size": 50331648,
+      "sha256": "a3b5a2e8f920608fa5a80d0b99770bf586d8b7cc08295862837f34c67786f1b3"
+    },
+    {
+      "name": "part-000012.bin",
+      "size": 10659258,
+      "sha256": "0f1cf76d7966324fdaa5cec4e8ca17d3eeb551327679eb15554784976d37a863"
+    }
+  ]
+}
